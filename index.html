@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NemLøn – Help and contact</title>
+<link rel="icon" href="logo.png">
+<style>
+:root{color-scheme:light dark;--bg:#F5F7FA;--card:#fff;--text:#111827;--muted:#4B5563;--blue:#2563EB;--line:#E5E7EB}
+@media(prefers-color-scheme:dark){:root{--bg:#111316;--card:#1E2126;--text:#F3F4F6;--muted:#A7AFBB;--blue:#6CA0FF;--line:#30353D}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);overflow-wrap:break-word}
+main{max-width:720px;margin:0 auto;padding:24px 20px 64px}header{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.2rem;color:var(--text);text-decoration:none}.brand img{width:40px;height:40px;border-radius:10px}
+select{font:inherit;font-size:1rem;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-height:44px}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin:18px 0 0}nav a{padding:8px 0}nav a[aria-current]{color:var(--text);font-weight:600;text-decoration:none}
+h1{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin:22px 0 8px}h2{font-size:1.12rem;margin:0 0 6px}
+section.card{background:var(--card);border-radius:16px;padding:18px 20px;margin:14px 0}section.card p{margin:0}ul{margin:0;padding-left:20px}li{margin:6px 0}
+a{color:var(--blue)}.muted{color:var(--muted);font-size:.95rem}.lang{display:none}
+html[data-lang=da] .lang[lang=da]{display:block}html[data-lang=en] .lang[lang=en]{display:block}html[data-lang=ro] .lang[lang=ro]{display:block}html[data-lang=pl] .lang[lang=pl]{display:block}html[data-lang=uk] .lang[lang=uk]{display:block}html[data-lang=de] .lang[lang=de]{display:block}</style>
+<noscript><style>.lang{display:block}</style></noscript>
+<script>(function(){var k=['da','en','ro','pl','uk','de'],r=document.documentElement,s=null;
+function pick(){var h=location.hash.slice(1);if(k.indexOf(h)>=0)return h;try{s=localStorage.getItem('lang')}catch(e){}if(k.indexOf(s)>=0)return s;
+var n=navigator.languages||[navigator.language||''];for(var i=0;i<n.length;i++){var c=n[i].slice(0,2).toLowerCase();if(k.indexOf(c)>=0)return c}return 'en'}
+function set(l){r.setAttribute('data-lang',l);r.lang=l;var e=document.getElementById('l');if(e)e.value=l}
+set(pick());window.addEventListener('hashchange',function(){set(pick())});
+document.addEventListener('DOMContentLoaded',function(){var e=document.getElementById('l');e.value=r.lang;e.addEventListener('change',function(){try{localStorage.setItem('lang',e.value)}catch(x){}
+if(location.hash)history.replaceState(null,'',location.pathname);set(e.value)})})})();</script>
+</head>
+<body>
+<main>
+<header><a class="brand" href="./"><img src="logo.png" alt="">NemLøn</a><select id="l" aria-label="Language"><option value="da">Dansk</option><option value="en">English</option><option value="ro">Română</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="de">Deutsch</option></select></header>
+<div class="lang" lang="da">
+<nav><a href="./" aria-current="page">Hjælp</a><a href="privacy.html">Privatliv</a><a href="terms.html">Vilkår</a></nav>
+<h1>Hjælp og kontakt</h1>
+<p>NemLøn er en iPhone-app til dig, der arbejder i Danmark. Den holder styr på dine timer, forklarer din lønseddel og hjælper dig med at finde den rigtige fagforening.</p>
+<section class="card"><h2>Skriv til os</h2><p>Skriv til <a href="mailto:nemlon.app@icloud.com">nemlon.app@icloud.com</a>. Fortæl kort, hvad der skete, og hvilken iPhone du har. Send ikke din lønseddel eller dit CPR-nummer.</p></section>
+<section class="card"><h2>Det kan appen</h2><ul><li><b>Timer:</b> start og stop en vagt, eller skriv den selv ind. Se timer om dagen, aftenen og natten, i weekenden og på helligdage.</li><li><b>Lønseddel:</b> tag et billede, eller vælg et billede eller en PDF. Appen forklarer hver linje, regner tallene efter og sammenligner timerne med dine egne.</li><li><b>Løn hver uge, hver 14. dag eller hver måned:</b> appen følger perioden på din lønseddel.</li><li><b>Fagforening og rettigheder:</b> hvilken fagforening der normalt forhandler på dit område, den lokale afdeling og dine vigtigste rettigheder.</li><li><b>Påmindelser,</b> hvis du vil have dem: om søndagen om dine timer og på lønningsdagen om din lønseddel.</li></ul></section>
+<section class="card"><h2>Gratis og Pro</h2><ul><li><b>Gratis:</b> timesedlen, ét job, en lønseddel som eksempel og to scanninger af lønseddel eller kontrakt.</li><li><b>NemLøn Pro, 69 kr. om året:</b> alle dine scanninger, sammenligning med sidste lønseddel, fagforeninger og rettigheder, ordbogen, PDF, udfyldning af en hel måned, flere job og iCloud-backup.</li></ul></section>
+<section class="card"><h2>Et tal er læst forkert</h2><p>Åbn lønsedlen, og vælg at udfylde tallet. Hvis linjerne ikke passer med nettolønnen, siger appen til og beder dig tjekke.</p></section>
+<section class="card"><h2>PDF’en er låst med en kode</h2><p>Åbn lønsedlen der, hvor du plejer at læse den, tag skærmbilleder, og tilføj dem i stedet. NemLøn beder aldrig om koden.</p></section>
+<section class="card"><h2>Opsig abonnementet</h2><p>iPhone Indstillinger → dit navn → Abonnementer → NemLøn. Apple står for refusion på <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></section>
+<section class="card"><h2>Uafhængig</h2><p>NemLøn er ikke tilknyttet nogen fagforening, arbejdsgiverorganisation eller myndighed. Alle beregninger er vejledende.</p></section>
+<p class="muted">Senest opdateret: 26. december 2026</p>
+</div>
+<div class="lang" lang="en">
+<nav><a href="./" aria-current="page">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<h1>Help and contact</h1>
+<p>NemLøn is an iPhone app for people who work in Denmark. It keeps track of your hours, explains your payslip (lønseddel) and helps you find the right union.</p>
+<section class="card"><h2>Write to us</h2><p>Write to <a href="mailto:nemlon.app@icloud.com">nemlon.app@icloud.com</a>. Tell us briefly what happened and which iPhone you have. Please do not send your payslip or your CPR number.</p></section>
+<section class="card"><h2>What the app does</h2><ul><li><b>Hours:</b> start and stop a shift or enter it yourself. See day, evening, night, weekend and public holiday hours.</li><li><b>Payslip:</b> take a photo or choose a picture or PDF. The app explains each row, adds the figures up and compares the hours with your own.</li><li><b>Weekly, every 2 weeks or monthly pay:</b> the app follows the period on your payslip.</li><li><b>Union and rights:</b> which union normally negotiates in your field, the local branch, and your most important rights.</li><li><b>Reminders,</b> if you want them: on Sunday for your hours and on payday for your payslip.</li></ul></section>
+<section class="card"><h2>Free and Pro</h2><ul><li><b>Free:</b> the time sheet, one job, a sample payslip and two scans of a payslip or contract.</li><li><b>NemLøn Pro, 69 kr. a year:</b> all your scans, comparison with your last payslip, unions and rights, the glossary, PDF export, filling in a whole month, several jobs and iCloud backup.</li></ul></section>
+<section class="card"><h2>A figure was read wrongly</h2><p>Open the payslip and choose to fill in the figure. If the rows do not add up to the net pay, the app tells you and asks you to check.</p></section>
+<section class="card"><h2>The PDF is locked with a code</h2><p>Open the payslip where you normally read it, take screenshots and add them instead. NemLøn never asks for the code.</p></section>
+<section class="card"><h2>Cancel the subscription</h2><p>iPhone Settings → your name → Subscriptions → NemLøn. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></section>
+<section class="card"><h2>Independent</h2><p>NemLøn is not affiliated with any union, employer organisation or public authority. All calculations are a guide.</p></section>
+<p class="muted">Last updated: 26 December 2026</p>
+</div>
+<div class="lang" lang="ro">
+<nav><a href="./" aria-current="page">Ajutor</a><a href="privacy.html">Confidențialitate</a><a href="terms.html">Termeni</a></nav>
+<h1>Ajutor și contact</h1>
+<p>NemLøn este o aplicație de iPhone pentru cei care lucrează în Danemarca. Îți ține pontajul, îți explică fluturașul (lønseddel) și te ajută să găsești sindicatul potrivit.</p>
+<section class="card"><h2>Scrie-ne</h2><p>Scrie la <a href="mailto:nemlon.app@icloud.com">nemlon.app@icloud.com</a>. Spune pe scurt ce s-a întâmplat și ce iPhone ai. Te rugăm să nu trimiți fluturașul sau numărul CPR.</p></section>
+<section class="card"><h2>Ce face aplicația</h2><ul><li><b>Pontaj:</b> pornești și oprești tura sau o scrii tu. Vezi orele de zi, de după-amiază, de noapte, din weekend și din sărbători.</li><li><b>Fluturaș:</b> faci o poză sau alegi o imagine ori un PDF. Aplicația explică fiecare rând, adună sumele și compară orele cu ale tale.</li><li><b>Salariu săptămânal, la 2 săptămâni sau lunar:</b> aplicația se ia după perioada de pe fluturaș.</li><li><b>Sindicat și drepturi:</b> ce sindicat negociază de obicei în domeniul tău, filiala locală și cele mai importante drepturi.</li><li><b>Notificări,</b> dacă le vrei: duminica pentru ore și în ziua de salariu pentru fluturaș.</li></ul></section>
+<section class="card"><h2>Gratuit și Pro</h2><ul><li><b>Gratuit:</b> pontajul, un loc de muncă, un fluturaș de exemplu și două scanări de fluturaș sau contract.</li><li><b>NemLøn Pro, 69 kr. pe an:</b> toate scanările tale, comparația cu ultimul fluturaș, sindicate și drepturi, dicționarul, export PDF, completarea unei luni întregi, mai multe locuri de muncă și copie de rezervă în iCloud.</li></ul></section>
+<section class="card"><h2>O sumă a fost citită greșit</h2><p>Deschide fluturașul și alege să completezi suma. Dacă rândurile nu dau salariul net, aplicația îți spune și te roagă să verifici.</p></section>
+<section class="card"><h2>PDF-ul e blocat cu un cod</h2><p>Deschide fluturașul unde îl citești de obicei, fă capturi de ecran și adaugă-le pe acelea. NemLøn nu îți cere niciodată codul.</p></section>
+<section class="card"><h2>Anularea abonamentului</h2><p>Configurări iPhone → numele tău → Abonamente → NemLøn. Rambursările le face Apple, la <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></section>
+<section class="card"><h2>Independent</h2><p>NemLøn nu are legătură cu niciun sindicat, nicio organizație patronală sau autoritate. Toate calculele sunt orientative.</p></section>
+<p class="muted">Ultima actualizare: 26 decembrie 2026</p>
+</div>
+<div class="lang" lang="pl">
+<nav><a href="./" aria-current="page">Pomoc</a><a href="privacy.html">Prywatność</a><a href="terms.html">Warunki</a></nav>
+<h1>Pomoc i kontakt</h1>
+<p>NemLøn to aplikacja na iPhone’a dla osób pracujących w Danii. Zapisuje godziny pracy, objaśnia pasek wypłaty (lønseddel) i pomaga znaleźć właściwy związek zawodowy.</p>
+<section class="card"><h2>Napisz do nas</h2><p>Napisz na <a href="mailto:nemlon.app@icloud.com">nemlon.app@icloud.com</a>. Opisz krótko, co się stało i jaki masz iPhone. Nie wysyłaj paska wypłaty ani numeru CPR.</p></section>
+<section class="card"><h2>Co robi aplikacja</h2><ul><li><b>Godziny:</b> rozpocznij i zakończ zmianę albo wpisz ją samodzielnie. Zobacz godziny dzienne, wieczorne, nocne, weekendowe i świąteczne.</li><li><b>Pasek wypłaty:</b> zrób zdjęcie albo wybierz obraz lub PDF. Aplikacja objaśnia każdą pozycję, sumuje kwoty i porównuje godziny z Twoimi.</li><li><b>Wypłata co tydzień, co 2 tygodnie lub co miesiąc:</b> aplikacja kieruje się okresem na pasku.</li><li><b>Związek i prawa:</b> który związek zwykle negocjuje w Twojej branży, lokalny oddział i najważniejsze prawa.</li><li><b>Przypomnienia,</b> jeśli chcesz: w niedzielę o godzinach i w dniu wypłaty o pasku.</li></ul></section>
+<section class="card"><h2>Za darmo i Pro</h2><ul><li><b>Za darmo:</b> ewidencja godzin, jedna praca, przykładowy pasek i dwa skany paska lub umowy.</li><li><b>NemLøn Pro, 69 kr. rocznie:</b> wszystkie Twoje skany, porównanie z ostatnim paskiem, związki i prawa, słownik, eksport PDF, wypełnianie całego miesiąca, kilka prac i kopia w iCloud.</li></ul></section>
+<section class="card"><h2>Kwota została źle odczytana</h2><p>Otwórz pasek i wybierz wpisanie kwoty. Jeśli pozycje nie sumują się do wypłaty netto, aplikacja o tym powie i poprosi o sprawdzenie.</p></section>
+<section class="card"><h2>PDF jest zablokowany kodem</h2><p>Otwórz pasek tam, gdzie zwykle go czytasz, zrób zrzuty ekranu i dodaj je zamiast pliku. NemLøn nigdy nie prosi o kod.</p></section>
+<section class="card"><h2>Anulowanie subskrypcji</h2><p>Ustawienia iPhone’a → Twoje imię i nazwisko → Subskrypcje → NemLøn. Zwrotami zajmuje się Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></section>
+<section class="card"><h2>Niezależność</h2><p>NemLøn nie jest powiązany z żadnym związkiem, organizacją pracodawców ani urzędem. Wszystkie obliczenia są orientacyjne.</p></section>
+<p class="muted">Ostatnia aktualizacja: 26 grudnia 2026</p>
+</div>
+<div class="lang" lang="uk">
+<nav><a href="./" aria-current="page">Допомога</a><a href="privacy.html">Приватність</a><a href="terms.html">Умови</a></nav>
+<h1>Допомога і контакти</h1>
+<p>NemLøn — застосунок для iPhone для тих, хто працює в Данії. Він веде облік годин, пояснює розрахунковий лист (lønseddel) і допомагає знайти потрібну профспілку.</p>
+<section class="card"><h2>Напишіть нам</h2><p>Пишіть на <a href="mailto:nemlon.app@icloud.com">nemlon.app@icloud.com</a>. Коротко опишіть, що сталося і який у вас iPhone. Не надсилайте розрахунковий лист чи номер CPR.</p></section>
+<section class="card"><h2>Що робить застосунок</h2><ul><li><b>Години:</b> почніть і завершіть зміну або впишіть її самі. Ви бачите денні, вечірні, нічні години, вихідні та свята.</li><li><b>Розрахунковий лист:</b> сфотографуйте або виберіть зображення чи PDF. Застосунок пояснює кожен рядок, додає суми та порівнює години з вашими.</li><li><b>Зарплата щотижня, раз на 2 тижні або щомісяця:</b> застосунок орієнтується на період у листі.</li><li><b>Профспілка і права:</b> яка профспілка зазвичай веде переговори у вашій галузі, місцеве відділення та найважливіші права.</li><li><b>Нагадування,</b> якщо хочете: у неділю про години та в день зарплати про лист.</li></ul></section>
+<section class="card"><h2>Безкоштовно і Pro</h2><ul><li><b>Безкоштовно:</b> облік годин, одна робота, зразок листа та два сканування листа або договору.</li><li><b>NemLøn Pro, 69 kr. на рік:</b> усі ваші сканування, порівняння з останнім листом, профспілки і права, словник, PDF, заповнення цілого місяця, кілька робіт і резервна копія в iCloud.</li></ul></section>
+<section class="card"><h2>Суму прочитано неправильно</h2><p>Відкрийте лист і виберіть заповнення суми. Якщо рядки не дають суму до виплати, застосунок скаже про це й попросить перевірити.</p></section>
+<section class="card"><h2>PDF заблоковано кодом</h2><p>Відкрийте лист там, де зазвичай його читаєте, зробіть знімки екрана й додайте їх. NemLøn ніколи не просить код.</p></section>
+<section class="card"><h2>Скасувати підписку</h2><p>Параметри iPhone → ваше ім’я → Підписки → NemLøn. Повернення коштів здійснює Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></section>
+<section class="card"><h2>Незалежність</h2><p>NemLøn не пов’язаний із жодною профспілкою, організацією роботодавців чи органом влади. Усі розрахунки орієнтовні.</p></section>
+<p class="muted">Останнє оновлення: 26 грудня 2026 р.</p>
+</div>
+<div class="lang" lang="de">
+<nav><a href="./" aria-current="page">Hilfe</a><a href="privacy.html">Datenschutz</a><a href="terms.html">Bedingungen</a></nav>
+<h1>Hilfe und Kontakt</h1>
+<p>NemLøn ist eine iPhone-App für alle, die in Dänemark arbeiten. Sie erfasst deine Stunden, erklärt deinen Lohnzettel (lønseddel) und hilft dir, die richtige Gewerkschaft zu finden.</p>
+<section class="card"><h2>Schreib uns</h2><p>Schreib an <a href="mailto:nemlon.app@icloud.com">nemlon.app@icloud.com</a>. Beschreibe kurz, was passiert ist und welches iPhone du hast. Schicke bitte weder deinen Lohnzettel noch deine CPR-Nummer.</p></section>
+<section class="card"><h2>Das kann die App</h2><ul><li><b>Stunden:</b> Schicht starten und beenden oder selbst eintragen. Du siehst Tag-, Abend-, Nacht-, Wochenend- und Feiertagsstunden.</li><li><b>Lohnzettel:</b> Foto machen oder Bild bzw. PDF wählen. Die App erklärt jede Zeile, rechnet die Beträge nach und vergleicht die Stunden mit deinen.</li><li><b>Lohn jede Woche, alle 2 Wochen oder jeden Monat:</b> die App richtet sich nach dem Zeitraum auf dem Lohnzettel.</li><li><b>Gewerkschaft und Rechte:</b> welche Gewerkschaft in deiner Branche normalerweise verhandelt, die örtliche Abteilung und deine wichtigsten Rechte.</li><li><b>Erinnerungen,</b> wenn du möchtest: sonntags an die Stunden und am Zahltag an den Lohnzettel.</li></ul></section>
+<section class="card"><h2>Kostenlos und Pro</h2><ul><li><b>Kostenlos:</b> Stundenzettel, ein Job, ein Beispiel-Lohnzettel und zwei Scans von Lohnzettel oder Vertrag.</li><li><b>NemLøn Pro, 69 kr. pro Jahr:</b> alle deine Scans, Vergleich mit dem letzten Lohnzettel, Gewerkschaften und Rechte, Glossar, PDF-Export, Ausfüllen eines ganzen Monats, mehrere Jobs und iCloud-Backup.</li></ul></section>
+<section class="card"><h2>Ein Betrag wurde falsch gelesen</h2><p>Öffne den Lohnzettel und trage den Betrag ein. Ergeben die Zeilen nicht den Nettolohn, sagt die App Bescheid und bittet dich um Prüfung.</p></section>
+<section class="card"><h2>Das PDF ist mit einem Code gesperrt</h2><p>Öffne den Lohnzettel dort, wo du ihn sonst liest, mach Screenshots und füge diese hinzu. NemLøn fragt nie nach dem Code.</p></section>
+<section class="card"><h2>Abo kündigen</h2><p>iPhone-Einstellungen → dein Name → Abonnements → NemLøn. Erstattungen übernimmt Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></section>
+<section class="card"><h2>Unabhängig</h2><p>NemLøn ist mit keiner Gewerkschaft, keinem Arbeitgeberverband und keiner Behörde verbunden. Alle Berechnungen sind Richtwerte.</p></section>
+<p class="muted">Zuletzt aktualisiert: 26. Dezember 2026</p>
+</div>
+</main>
+</body>
+</html>

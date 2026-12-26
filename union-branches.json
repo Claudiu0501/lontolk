@@ -1,0 +1,1404 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-25",
+  "disclaimer": "Public local-branch contacts for vejledende guidance. Mapping from postnummer to branch is approximate and should be confirmed on the union website. NemLøn lists role, sector group and branch only — never staff names.",
+  "sources": [
+    "https://www.3f.dk/kontakt/find-afdeling",
+    "https://www.hk.dk/omhk/kontakt",
+    "https://www.foa.dk",
+    "https://www.danskmetal.dk/kontakt"
+  ],
+  "unions": {
+    "3f": {
+      "name": "3F",
+      "website": "https://www.3f.dk",
+      "phone": "70 300 300"
+    },
+    "hk": {
+      "name": "HK",
+      "website": "https://www.hk.dk",
+      "phone": "7011 4545"
+    },
+    "foa": {
+      "name": "FOA",
+      "website": "https://www.foa.dk",
+      "phone": "46 97 26 26"
+    },
+    "danskmetal": {
+      "name": "Dansk Metal",
+      "website": "https://www.danskmetal.dk",
+      "phone": "33 63 20 00"
+    }
+  },
+  "branches": {
+    "3f-kobenhavn": {
+      "id": "3f-kobenhavn",
+      "union": "3f",
+      "name": "3F København",
+      "url": "https://www.3f.dk/koebenhavn",
+      "phone": "70 300 999"
+    },
+    "3f-storkobenhavn": {
+      "id": "3f-storkobenhavn",
+      "union": "3f",
+      "name": "3F Storkøbenhavn",
+      "url": "https://www.3f.dk/storkoebenhavn",
+      "phone": "70 300 832"
+    },
+    "3f-kastrup": {
+      "id": "3f-kastrup",
+      "union": "3f",
+      "name": "3F Kastrup",
+      "url": "https://www.3f.dk/kastrup",
+      "phone": "70 300 950"
+    },
+    "3f-hoje-taastrup": {
+      "id": "3f-hoje-taastrup",
+      "union": "3f",
+      "name": "3F Høje-Taastrup",
+      "url": "https://www.3f.dk/hoeje-taastrup",
+      "phone": "70 300 956"
+    },
+    "3f-molleaaen": {
+      "id": "3f-molleaaen",
+      "union": "3f",
+      "name": "3F Mølleåen",
+      "url": "https://www.3f.dk/moelleaaen",
+      "phone": "70 300 952"
+    },
+    "3f-nordsjaelland": {
+      "id": "3f-nordsjaelland",
+      "union": "3f",
+      "name": "3F Nordsjælland",
+      "url": "https://www.3f.dk/nordsjaelland",
+      "phone": "70 300 808"
+    },
+    "3f-bornholm": {
+      "id": "3f-bornholm",
+      "union": "3f",
+      "name": "3F Bornholm",
+      "url": "https://www.3f.dk/bornholm",
+      "phone": "70 300 800"
+    },
+    "3f-roskilde": {
+      "id": "3f-roskilde",
+      "union": "3f",
+      "name": "3F Roskilde",
+      "url": "https://www.3f.dk/roskilde",
+      "phone": "70 300 878"
+    },
+    "3f-koege": {
+      "id": "3f-koege",
+      "union": "3f",
+      "name": "3F Køge Bugt",
+      "url": "https://www.3f.dk/koege-bugt",
+      "phone": "70 300 880"
+    },
+    "3f-holbaek": {
+      "id": "3f-holbaek",
+      "union": "3f",
+      "name": "3F Holbæk-Odsherred",
+      "url": "https://www.3f.dk/holbaek-odsherred",
+      "phone": "70 300 914"
+    },
+    "3f-kalundborg": {
+      "id": "3f-kalundborg",
+      "union": "3f",
+      "name": "3F Kalundborg",
+      "url": "https://www.3f.dk/kalundborg",
+      "phone": "70 300 900"
+    },
+    "3f-slagelse": {
+      "id": "3f-slagelse",
+      "union": "3f",
+      "name": "3F Slagelse",
+      "url": "https://www.3f.dk/slagelse",
+      "phone": "70 300 922"
+    },
+    "3f-storebaelt": {
+      "id": "3f-storebaelt",
+      "union": "3f",
+      "name": "3F Storebælt",
+      "url": "https://www.3f.dk/storebaelt",
+      "phone": "70 300 918"
+    },
+    "3f-midt-ostsjaelland": {
+      "id": "3f-midt-ostsjaelland",
+      "union": "3f",
+      "name": "3F Midt & Østsjælland",
+      "url": "https://www.3f.dk/midt-oestsjaelland",
+      "phone": "70 300 920"
+    },
+    "3f-sydsjaelland": {
+      "id": "3f-sydsjaelland",
+      "union": "3f",
+      "name": "3F Sydsjælland",
+      "url": "https://www.3f.dk/sydsjaelland",
+      "phone": "70 300 886"
+    },
+    "3f-guldborgsund": {
+      "id": "3f-guldborgsund",
+      "union": "3f",
+      "name": "3F Guldborgsund",
+      "url": "https://www.3f.dk/guldborgsund",
+      "phone": "70 300 882"
+    },
+    "3f-lolland": {
+      "id": "3f-lolland",
+      "union": "3f",
+      "name": "3F Lolland",
+      "url": "https://www.3f.dk/lolland",
+      "phone": "70 300 884"
+    },
+    "3f-odense": {
+      "id": "3f-odense",
+      "union": "3f",
+      "name": "3F Odense",
+      "url": "https://www.3f.dk/odense-industri",
+      "phone": "70 300 812"
+    },
+    "3f-sjaelland": {
+      "id": "3f-sjaelland",
+      "union": "3f",
+      "name": "3F Sjælland",
+      "url": "https://www.3f.dk/roskilde",
+      "phone": "70 300 878"
+    },
+    "3f-vestfyn": {
+      "id": "3f-vestfyn",
+      "union": "3f",
+      "name": "3F Vestfyn",
+      "url": "https://www.3f.dk/vestfyn",
+      "phone": "70 300 822"
+    },
+    "3f-sydfyn": {
+      "id": "3f-sydfyn",
+      "union": "3f",
+      "name": "3F Sydfyn",
+      "url": "https://www.3f.dk/sydfyn",
+      "phone": "70 300 820"
+    },
+    "3f-ostfyn": {
+      "id": "3f-ostfyn",
+      "union": "3f",
+      "name": "3F Østfyn",
+      "url": "https://www.3f.dk/oestfyn",
+      "phone": "70 300 824"
+    },
+    "3f-kolding": {
+      "id": "3f-kolding",
+      "union": "3f",
+      "name": "3F Kolding",
+      "url": "https://www.3f.dk/kolding",
+      "phone": "70 300 908"
+    },
+    "3f-fredericia": {
+      "id": "3f-fredericia",
+      "union": "3f",
+      "name": "3F Fredericia",
+      "url": "https://www.3f.dk/fredericia",
+      "phone": "70 300 902"
+    },
+    "3f-vejle": {
+      "id": "3f-vejle",
+      "union": "3f",
+      "name": "3F Vejle",
+      "url": "https://www.3f.dk/vejle",
+      "phone": "70 300 910"
+    },
+    "3f-esbjerg": {
+      "id": "3f-esbjerg",
+      "union": "3f",
+      "name": "3F Esbjerg",
+      "url": "https://www.3f.dk/esbjerg",
+      "phone": "70 300 955"
+    },
+    "3f-varde": {
+      "id": "3f-varde",
+      "union": "3f",
+      "name": "3F Varde-Billund",
+      "url": "https://www.3f.dk/varde-billund",
+      "phone": "70 300 864"
+    },
+    "3f-kongeaen": {
+      "id": "3f-kongeaen",
+      "union": "3f",
+      "name": "3F Kongeåen",
+      "url": "https://www.3f.dk/kongeaen",
+      "phone": "70 300 866"
+    },
+    "3f-vojens": {
+      "id": "3f-vojens",
+      "union": "3f",
+      "name": "3F Vojens",
+      "url": "https://www.3f.dk/vojens",
+      "phone": "70 300 894"
+    },
+    "3f-aabenraa": {
+      "id": "3f-aabenraa",
+      "union": "3f",
+      "name": "3F Aabenraa",
+      "url": "https://www.3f.dk/aabenraa",
+      "phone": "70 300 916"
+    },
+    "3f-als": {
+      "id": "3f-als",
+      "union": "3f",
+      "name": "3F Als",
+      "url": "https://www.3f.dk/als",
+      "phone": "70 300 948"
+    },
+    "3f-sydjylland": {
+      "id": "3f-sydjylland",
+      "union": "3f",
+      "name": "3F Sydjylland",
+      "url": "https://www.3f.dk/kolding",
+      "phone": "70 300 908"
+    },
+    "3f-ringkobing-skjern": {
+      "id": "3f-ringkobing-skjern",
+      "union": "3f",
+      "name": "3F Ringkøbing-Skjern",
+      "url": "https://www.3f.dk/ringkoebing-skjern",
+      "phone": "70 300 874"
+    },
+    "3f-holstebro": {
+      "id": "3f-holstebro",
+      "union": "3f",
+      "name": "3F Holstebro-Lemvig",
+      "url": "https://www.3f.dk/holstebro-lemvig",
+      "phone": "70 300 870"
+    },
+    "3f-midtjylland": {
+      "id": "3f-midtjylland",
+      "union": "3f",
+      "name": "3F Midtjylland",
+      "url": "https://www.3f.dk/midtjylland",
+      "phone": "70 300 868"
+    },
+    "3f-skive": {
+      "id": "3f-skive",
+      "union": "3f",
+      "name": "3F Skive-Egnen",
+      "url": "https://www.3f.dk/skive-egnen",
+      "phone": "70 300 928"
+    },
+    "3f-thy-mors": {
+      "id": "3f-thy-mors",
+      "union": "3f",
+      "name": "3F Thy-Mors",
+      "url": "https://www.3f.dk/thy-mors",
+      "phone": "70 300 930"
+    },
+    "3f-viborg": {
+      "id": "3f-viborg",
+      "union": "3f",
+      "name": "3F Viborg",
+      "url": "https://www.3f.dk/viborg",
+      "phone": "70 300 932"
+    },
+    "3f-silkeborg": {
+      "id": "3f-silkeborg",
+      "union": "3f",
+      "name": "3F Bjerringbro-Silkeborg",
+      "url": "https://www.3f.dk/bjerringbro-silkeborg",
+      "phone": "70 300 940"
+    },
+    "3f-aarhus": {
+      "id": "3f-aarhus",
+      "union": "3f",
+      "name": "3F Aarhus",
+      "url": "https://www.3f.dk/aarhus",
+      "phone": "70 300 946"
+    },
+    "3f-horsens": {
+      "id": "3f-horsens",
+      "union": "3f",
+      "name": "3F Horsens",
+      "url": "https://www.3f.dk/horsens",
+      "phone": "70 300 906"
+    },
+    "3f-hedensted": {
+      "id": "3f-hedensted",
+      "union": "3f",
+      "name": "3F Hedensted",
+      "url": "https://www.3f.dk/hedensted",
+      "phone": "70 300 904"
+    },
+    "3f-skanderborg": {
+      "id": "3f-skanderborg",
+      "union": "3f",
+      "name": "3F Søhøjlandet",
+      "url": "https://www.3f.dk/soehoejlandet",
+      "phone": "70 300 942"
+    },
+    "3f-randers": {
+      "id": "3f-randers",
+      "union": "3f",
+      "name": "3F Randers",
+      "url": "https://www.3f.dk/randers",
+      "phone": "70 300 936"
+    },
+    "3f-djursland": {
+      "id": "3f-djursland",
+      "union": "3f",
+      "name": "3F Djursland",
+      "url": "https://www.3f.dk/djursland",
+      "phone": "70 300 934"
+    },
+    "3f-aalborg": {
+      "id": "3f-aalborg",
+      "union": "3f",
+      "name": "3F Aalborg",
+      "url": "https://www.3f.dk/aalborg",
+      "phone": "70 300 858"
+    },
+    "3f-nordjylland": {
+      "id": "3f-nordjylland",
+      "union": "3f",
+      "name": "3F Nordjylland",
+      "url": "https://www.3f.dk/aalborg",
+      "phone": "70 300 858"
+    },
+    "3f-hjobro": {
+      "id": "3f-hjobro",
+      "union": "3f",
+      "name": "3F Mariager Fjord",
+      "url": "https://www.3f.dk/mariager-fjord",
+      "phone": "70 300 854"
+    },
+    "3f-skagerak": {
+      "id": "3f-skagerak",
+      "union": "3f",
+      "name": "3F Skagerak",
+      "url": "https://www.3f.dk/skagerak",
+      "phone": "70 300 850"
+    },
+    "3f-midtvendsyssel": {
+      "id": "3f-midtvendsyssel",
+      "union": "3f",
+      "name": "3F Midtvendsyssel",
+      "url": "https://www.3f.dk/midtvendsyssel",
+      "phone": "70 300 844"
+    },
+    "3f-frederikshavn": {
+      "id": "3f-frederikshavn",
+      "union": "3f",
+      "name": "3F Frederikshavn",
+      "url": "https://www.3f.dk/frederikshavn",
+      "phone": "70 300 846"
+    },
+    "hk-hovedstaden": {
+      "id": "hk-hovedstaden",
+      "union": "hk",
+      "name": "HK Hovedstaden",
+      "url": "https://www.hk.dk/omhk/afdeling/hk-hovedstaden",
+      "phone": "7011 4545"
+    },
+    "hk-sjaelland": {
+      "id": "hk-sjaelland",
+      "union": "hk",
+      "name": "HK Sjælland",
+      "url": "https://www.hk.dk/omhk/afdeling/sjaelland",
+      "phone": "7011 4545"
+    },
+    "hk-fyn": {
+      "id": "hk-fyn",
+      "union": "hk",
+      "name": "HK Fyn",
+      "url": "https://www.hk.dk/omhk/afdeling/fyn",
+      "phone": "7011 4545"
+    },
+    "hk-midtvest": {
+      "id": "hk-midtvest",
+      "union": "hk",
+      "name": "HK MidtVest",
+      "url": "https://www.hk.dk/omhk/afdeling/midtvest",
+      "phone": "7011 4545"
+    },
+    "hk-ostjylland": {
+      "id": "hk-ostjylland",
+      "union": "hk",
+      "name": "HK Østjylland",
+      "url": "https://www.hk.dk/omhk/afdeling/oestjylland",
+      "phone": "7011 4545"
+    },
+    "hk-sydjylland": {
+      "id": "hk-sydjylland",
+      "union": "hk",
+      "name": "HK Sydjylland",
+      "url": "https://www.hk.dk/omhk/afdeling/sydjylland",
+      "phone": "7011 4545"
+    },
+    "hk-nordjylland": {
+      "id": "hk-nordjylland",
+      "union": "hk",
+      "name": "HK Nordjylland",
+      "url": "https://www.hk.dk/omhk/afdeling/nordjylland",
+      "phone": "7011 4545"
+    },
+    "foa-1": {
+      "id": "foa-1",
+      "union": "foa",
+      "name": "FOA 1",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 11 00"
+    },
+    "foa-sosu": {
+      "id": "foa-sosu",
+      "union": "foa",
+      "name": "FOA SOSU",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 22 22"
+    },
+    "foa-nordsjaelland": {
+      "id": "foa-nordsjaelland",
+      "union": "foa",
+      "name": "FOA Nordsjælland",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 33 90"
+    },
+    "foa-bornholm": {
+      "id": "foa-bornholm",
+      "union": "foa",
+      "name": "FOA Bornholm",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 33 13"
+    },
+    "foa-roskilde": {
+      "id": "foa-roskilde",
+      "union": "foa",
+      "name": "FOA Roskilde",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 19 90"
+    },
+    "foa-koege": {
+      "id": "foa-koege",
+      "union": "foa",
+      "name": "FOA Køge",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 16 00"
+    },
+    "foa-vestsjaelland": {
+      "id": "foa-vestsjaelland",
+      "union": "foa",
+      "name": "FOA Vestsjælland",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 38 60"
+    },
+    "foa-storstrom": {
+      "id": "foa-storstrom",
+      "union": "foa",
+      "name": "FOA Storstrøm",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 28 00"
+    },
+    "foa-guldborgsund": {
+      "id": "foa-guldborgsund",
+      "union": "foa",
+      "name": "FOA Guldborgsund",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 17 50"
+    },
+    "foa-odense": {
+      "id": "foa-odense",
+      "union": "foa",
+      "name": "FOA Odense",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 18 00"
+    },
+    "foa-sydfyn": {
+      "id": "foa-sydfyn",
+      "union": "foa",
+      "name": "FOA Sydfyn",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 27 27"
+    },
+    "foa-trekanten": {
+      "id": "foa-trekanten",
+      "union": "foa",
+      "name": "FOA Trekanten",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 36 10"
+    },
+    "foa-vest": {
+      "id": "foa-vest",
+      "union": "foa",
+      "name": "FOA Vest",
+      "url": "https://www.foa.dk",
+      "phone": "76 10 93 50"
+    },
+    "foa-sonderjylland": {
+      "id": "foa-sonderjylland",
+      "union": "foa",
+      "name": "FOA Sønderjylland",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 35 00"
+    },
+    "foa-midtvest": {
+      "id": "foa-midtvest",
+      "union": "foa",
+      "name": "FOA Midt- og Vestjylland",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 14 14"
+    },
+    "foa-midtjylland": {
+      "id": "foa-midtjylland",
+      "union": "foa",
+      "name": "FOA Midtjylland",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 30 30"
+    },
+    "foa-silkeborg": {
+      "id": "foa-silkeborg",
+      "union": "foa",
+      "name": "FOA Silkeborg-Skanderborg",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 20 20"
+    },
+    "foa-aarhus": {
+      "id": "foa-aarhus",
+      "union": "foa",
+      "name": "FOA Århus",
+      "url": "https://www.foa.dk",
+      "phone": "89 36 66 66"
+    },
+    "foa-horsens": {
+      "id": "foa-horsens",
+      "union": "foa",
+      "name": "FOA Horsens",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 14 55"
+    },
+    "foa-randers": {
+      "id": "foa-randers",
+      "union": "foa",
+      "name": "FOA Randers",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 19 00"
+    },
+    "foa-nordjylland": {
+      "id": "foa-nordjylland",
+      "union": "foa",
+      "name": "FOA Nordjylland",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 29 00"
+    },
+    "foa-vendsyssel": {
+      "id": "foa-vendsyssel",
+      "union": "foa",
+      "name": "FOA Vendsyssel",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 13 46"
+    },
+    "foa-frederikshavn": {
+      "id": "foa-frederikshavn",
+      "union": "foa",
+      "name": "FOA Frederikshavn",
+      "url": "https://www.foa.dk",
+      "phone": "46 97 11 70"
+    },
+    "metal-hovedstaden": {
+      "id": "metal-hovedstaden",
+      "union": "danskmetal",
+      "name": "Dansk Metal Hovedstaden",
+      "url": "https://www.danskmetal.dk/kontakt",
+      "phone": "33 63 20 00"
+    },
+    "metal-sjaelland": {
+      "id": "metal-sjaelland",
+      "union": "danskmetal",
+      "name": "Dansk Metal Sjælland",
+      "url": "https://www.danskmetal.dk/kontakt",
+      "phone": "33 63 20 00"
+    },
+    "metal-fyn": {
+      "id": "metal-fyn",
+      "union": "danskmetal",
+      "name": "Dansk Metal Fyn",
+      "url": "https://www.danskmetal.dk/kontakt",
+      "phone": "33 63 20 00"
+    },
+    "metal-syd": {
+      "id": "metal-syd",
+      "union": "danskmetal",
+      "name": "Dansk Metal Sydjylland",
+      "url": "https://www.danskmetal.dk/kontakt",
+      "phone": "33 63 20 00"
+    },
+    "metal-vest": {
+      "id": "metal-vest",
+      "union": "danskmetal",
+      "name": "Metal Tele Vest",
+      "url": "https://www.danskmetal.dk/lokalafdelinger/metal-tele-vest/kontakt",
+      "phone": "87 32 11 11"
+    },
+    "metal-aarhus": {
+      "id": "metal-aarhus",
+      "union": "danskmetal",
+      "name": "Metal Tele Vest",
+      "url": "https://www.danskmetal.dk/lokalafdelinger/metal-tele-vest/kontakt",
+      "phone": "87 32 11 11"
+    },
+    "metal-nord": {
+      "id": "metal-nord",
+      "union": "danskmetal",
+      "name": "Dansk Metal Nordjylland",
+      "url": "https://www.danskmetal.dk/kontakt",
+      "phone": "33 63 20 00"
+    },
+    "3f-nordhojfyn": {
+      "id": "3f-nordhojfyn",
+      "union": "3f",
+      "name": "3F Nordhøjfyn",
+      "url": "https://www.3f.dk/nordhoejfyn",
+      "phone": "70 300 810"
+    },
+    "3f-midtfjord": {
+      "id": "3f-midtfjord",
+      "union": "3f",
+      "name": "3F Midtfjord",
+      "url": "https://www.3f.dk/midtfjord",
+      "phone": "70 300 856"
+    }
+  },
+  "ranges": [
+    {
+      "from": 1000,
+      "to": 1799,
+      "region": "København",
+      "branches": {
+        "3f": "3f-kobenhavn",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-1",
+        "danskmetal": "metal-hovedstaden"
+      }
+    },
+    {
+      "from": 1800,
+      "to": 1999,
+      "region": "Frederiksberg",
+      "branches": {
+        "3f": "3f-kobenhavn",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-sosu",
+        "danskmetal": "metal-hovedstaden"
+      }
+    },
+    {
+      "from": 2000,
+      "to": 2499,
+      "region": "København N/NV",
+      "branches": {
+        "3f": "3f-kobenhavn",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-1",
+        "danskmetal": "metal-hovedstaden"
+      }
+    },
+    {
+      "from": 2500,
+      "to": 2599,
+      "region": "Valby",
+      "branches": {
+        "3f": "3f-kobenhavn",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-1",
+        "danskmetal": "metal-hovedstaden"
+      }
+    },
+    {
+      "from": 2600,
+      "to": 2699,
+      "region": "Glostrup/Taastrup",
+      "branches": {
+        "3f": "3f-hoje-taastrup",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-1",
+        "danskmetal": "metal-hovedstaden"
+      }
+    },
+    {
+      "from": 2700,
+      "to": 2769,
+      "region": "Ballerup/Herlev",
+      "branches": {
+        "3f": "3f-storkobenhavn",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-1",
+        "danskmetal": "metal-hovedstaden"
+      }
+    },
+    {
+      "from": 2770,
+      "to": 2799,
+      "region": "Kastrup",
+      "branches": {
+        "3f": "3f-kastrup",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-1",
+        "danskmetal": "metal-hovedstaden"
+      }
+    },
+    {
+      "from": 2800,
+      "to": 2999,
+      "region": "Lyngby/Nordsjælland nær",
+      "branches": {
+        "3f": "3f-molleaaen",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-nordsjaelland",
+        "danskmetal": "metal-hovedstaden"
+      }
+    },
+    {
+      "from": 3000,
+      "to": 3399,
+      "region": "Nordsjælland kyst",
+      "branches": {
+        "3f": "3f-nordsjaelland",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-nordsjaelland",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 3400,
+      "to": 3699,
+      "region": "Hillerød/Nordsjælland",
+      "branches": {
+        "3f": "3f-nordsjaelland",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-nordsjaelland",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 3700,
+      "to": 3799,
+      "region": "Bornholm",
+      "branches": {
+        "3f": "3f-bornholm",
+        "hk": "hk-hovedstaden",
+        "foa": "foa-bornholm",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 3800,
+      "to": 3999,
+      "region": "Nordsjælland vest",
+      "branches": {
+        "3f": "3f-nordsjaelland",
+        "hk": "hk-sjaelland",
+        "foa": "foa-nordsjaelland",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4000,
+      "to": 4099,
+      "region": "Roskilde",
+      "branches": {
+        "3f": "3f-roskilde",
+        "hk": "hk-sjaelland",
+        "foa": "foa-roskilde",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4100,
+      "to": 4199,
+      "region": "Ringsted",
+      "branches": {
+        "3f": "3f-midt-ostsjaelland",
+        "hk": "hk-sjaelland",
+        "foa": "foa-vestsjaelland",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4200,
+      "to": 4219,
+      "region": "Slagelse",
+      "branches": {
+        "3f": "3f-slagelse",
+        "hk": "hk-sjaelland",
+        "foa": "foa-vestsjaelland",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4220,
+      "to": 4299,
+      "region": "Korsør/Storebælt",
+      "branches": {
+        "3f": "3f-storebaelt",
+        "hk": "hk-sjaelland",
+        "foa": "foa-vestsjaelland",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4300,
+      "to": 4399,
+      "region": "Holbæk",
+      "branches": {
+        "3f": "3f-holbaek",
+        "hk": "hk-sjaelland",
+        "foa": "foa-vestsjaelland",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4400,
+      "to": 4499,
+      "region": "Kalundborg",
+      "branches": {
+        "3f": "3f-kalundborg",
+        "hk": "hk-sjaelland",
+        "foa": "foa-vestsjaelland",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4500,
+      "to": 4599,
+      "region": "Sjælland",
+      "branches": {
+        "3f": "3f-sjaelland",
+        "hk": "hk-sjaelland",
+        "foa": "foa-vestsjaelland",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4600,
+      "to": 4699,
+      "region": "Køge",
+      "branches": {
+        "3f": "3f-koege",
+        "hk": "hk-sjaelland",
+        "foa": "foa-koege",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4700,
+      "to": 4799,
+      "region": "Næstved",
+      "branches": {
+        "3f": "3f-sydsjaelland",
+        "hk": "hk-sjaelland",
+        "foa": "foa-storstrom",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4800,
+      "to": 4899,
+      "region": "Nykøbing F",
+      "branches": {
+        "3f": "3f-guldborgsund",
+        "hk": "hk-sjaelland",
+        "foa": "foa-guldborgsund",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 4900,
+      "to": 4999,
+      "region": "Lolland",
+      "branches": {
+        "3f": "3f-lolland",
+        "hk": "hk-sjaelland",
+        "foa": "foa-storstrom",
+        "danskmetal": "metal-sjaelland"
+      }
+    },
+    {
+      "from": 5000,
+      "to": 5299,
+      "region": "Odense",
+      "branches": {
+        "3f": "3f-odense",
+        "hk": "hk-fyn",
+        "foa": "foa-odense",
+        "danskmetal": "metal-fyn"
+      }
+    },
+    {
+      "from": 5300,
+      "to": 5499,
+      "region": "Nordfyn",
+      "branches": {
+        "3f": "3f-nordhojfyn",
+        "hk": "hk-fyn",
+        "foa": "foa-odense",
+        "danskmetal": "metal-fyn"
+      }
+    },
+    {
+      "from": 5500,
+      "to": 5599,
+      "region": "Middelfart",
+      "branches": {
+        "3f": "3f-vestfyn",
+        "hk": "hk-fyn",
+        "foa": "foa-odense",
+        "danskmetal": "metal-fyn"
+      }
+    },
+    {
+      "from": 5600,
+      "to": 5699,
+      "region": "Fyn vest",
+      "branches": {
+        "3f": "3f-vestfyn",
+        "hk": "hk-fyn",
+        "foa": "foa-odense",
+        "danskmetal": "metal-fyn"
+      }
+    },
+    {
+      "from": 5700,
+      "to": 5799,
+      "region": "Svendborg",
+      "branches": {
+        "3f": "3f-sydfyn",
+        "hk": "hk-fyn",
+        "foa": "foa-sydfyn",
+        "danskmetal": "metal-fyn"
+      }
+    },
+    {
+      "from": 5800,
+      "to": 5899,
+      "region": "Nyborg",
+      "branches": {
+        "3f": "3f-ostfyn",
+        "hk": "hk-fyn",
+        "foa": "foa-odense",
+        "danskmetal": "metal-fyn"
+      }
+    },
+    {
+      "from": 5900,
+      "to": 5999,
+      "region": "Fyn sydøst",
+      "branches": {
+        "3f": "3f-sydfyn",
+        "hk": "hk-fyn",
+        "foa": "foa-sydfyn",
+        "danskmetal": "metal-fyn"
+      }
+    },
+    {
+      "from": 6000,
+      "to": 6099,
+      "region": "Kolding",
+      "branches": {
+        "3f": "3f-kolding",
+        "hk": "hk-sydjylland",
+        "foa": "foa-trekanten",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 6100,
+      "to": 6199,
+      "region": "Haderslev",
+      "branches": {
+        "3f": "3f-vojens",
+        "hk": "hk-sydjylland",
+        "foa": "foa-sonderjylland",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 6200,
+      "to": 6299,
+      "region": "Aabenraa",
+      "branches": {
+        "3f": "3f-aabenraa",
+        "hk": "hk-sydjylland",
+        "foa": "foa-sonderjylland",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 6300,
+      "to": 6399,
+      "region": "Sønderjylland",
+      "branches": {
+        "3f": "3f-aabenraa",
+        "hk": "hk-sydjylland",
+        "foa": "foa-sonderjylland",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 6400,
+      "to": 6499,
+      "region": "Sønderborg/Als",
+      "branches": {
+        "3f": "3f-als",
+        "hk": "hk-sydjylland",
+        "foa": "foa-sonderjylland",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 6500,
+      "to": 6599,
+      "region": "Vojens",
+      "branches": {
+        "3f": "3f-vojens",
+        "hk": "hk-sydjylland",
+        "foa": "foa-sonderjylland",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 6600,
+      "to": 6699,
+      "region": "Vejen",
+      "branches": {
+        "3f": "3f-kongeaen",
+        "hk": "hk-sydjylland",
+        "foa": "foa-trekanten",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 6700,
+      "to": 6799,
+      "region": "Esbjerg",
+      "branches": {
+        "3f": "3f-esbjerg",
+        "hk": "hk-sydjylland",
+        "foa": "foa-vest",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 6800,
+      "to": 6899,
+      "region": "Varde",
+      "branches": {
+        "3f": "3f-varde",
+        "hk": "hk-sydjylland",
+        "foa": "foa-vest",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 6900,
+      "to": 6999,
+      "region": "Ringkøbing-Skjern",
+      "branches": {
+        "3f": "3f-ringkobing-skjern",
+        "hk": "hk-midtvest",
+        "foa": "foa-midtvest",
+        "danskmetal": "metal-vest"
+      }
+    },
+    {
+      "from": 7000,
+      "to": 7099,
+      "region": "Fredericia",
+      "branches": {
+        "3f": "3f-fredericia",
+        "hk": "hk-sydjylland",
+        "foa": "foa-trekanten",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 7100,
+      "to": 7199,
+      "region": "Vejle",
+      "branches": {
+        "3f": "3f-vejle",
+        "hk": "hk-sydjylland",
+        "foa": "foa-trekanten",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 7200,
+      "to": 7299,
+      "region": "Billund",
+      "branches": {
+        "3f": "3f-varde",
+        "hk": "hk-sydjylland",
+        "foa": "foa-vest",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 7300,
+      "to": 7399,
+      "region": "Midtjylland syd",
+      "branches": {
+        "3f": "3f-midtjylland",
+        "hk": "hk-midtvest",
+        "foa": "foa-midtvest",
+        "danskmetal": "metal-vest"
+      }
+    },
+    {
+      "from": 7400,
+      "to": 7499,
+      "region": "Herning",
+      "branches": {
+        "3f": "3f-midtjylland",
+        "hk": "hk-midtvest",
+        "foa": "foa-midtvest",
+        "danskmetal": "metal-vest"
+      }
+    },
+    {
+      "from": 7500,
+      "to": 7599,
+      "region": "Holstebro",
+      "branches": {
+        "3f": "3f-holstebro",
+        "hk": "hk-midtvest",
+        "foa": "foa-midtvest",
+        "danskmetal": "metal-vest"
+      }
+    },
+    {
+      "from": 7600,
+      "to": 7699,
+      "region": "Vestjylland",
+      "branches": {
+        "3f": "3f-holstebro",
+        "hk": "hk-midtvest",
+        "foa": "foa-midtvest",
+        "danskmetal": "metal-vest"
+      }
+    },
+    {
+      "from": 7700,
+      "to": 7799,
+      "region": "Thisted",
+      "branches": {
+        "3f": "3f-thy-mors",
+        "hk": "hk-nordjylland",
+        "foa": "foa-nordjylland",
+        "danskmetal": "metal-nord"
+      }
+    },
+    {
+      "from": 7800,
+      "to": 7899,
+      "region": "Skive",
+      "branches": {
+        "3f": "3f-skive",
+        "hk": "hk-midtvest",
+        "foa": "foa-midtjylland",
+        "danskmetal": "metal-vest"
+      }
+    },
+    {
+      "from": 7900,
+      "to": 7999,
+      "region": "Nordvestjylland",
+      "branches": {
+        "3f": "3f-thy-mors",
+        "hk": "hk-midtvest",
+        "foa": "foa-midtvest",
+        "danskmetal": "metal-vest"
+      }
+    },
+    {
+      "from": 8000,
+      "to": 8270,
+      "region": "Aarhus",
+      "branches": {
+        "3f": "3f-aarhus",
+        "hk": "hk-ostjylland",
+        "foa": "foa-aarhus",
+        "danskmetal": "metal-aarhus"
+      }
+    },
+    {
+      "from": 8271,
+      "to": 8499,
+      "region": "Østjylland",
+      "branches": {
+        "3f": "3f-aarhus",
+        "hk": "hk-ostjylland",
+        "foa": "foa-aarhus",
+        "danskmetal": "metal-aarhus"
+      }
+    },
+    {
+      "from": 8500,
+      "to": 8599,
+      "region": "Grenaa/Djursland",
+      "branches": {
+        "3f": "3f-djursland",
+        "hk": "hk-ostjylland",
+        "foa": "foa-randers",
+        "danskmetal": "metal-aarhus"
+      }
+    },
+    {
+      "from": 8600,
+      "to": 8659,
+      "region": "Silkeborg",
+      "branches": {
+        "3f": "3f-silkeborg",
+        "hk": "hk-ostjylland",
+        "foa": "foa-silkeborg",
+        "danskmetal": "metal-vest"
+      }
+    },
+    {
+      "from": 8660,
+      "to": 8699,
+      "region": "Skanderborg",
+      "branches": {
+        "3f": "3f-skanderborg",
+        "hk": "hk-ostjylland",
+        "foa": "foa-silkeborg",
+        "danskmetal": "metal-aarhus"
+      }
+    },
+    {
+      "from": 8700,
+      "to": 8721,
+      "region": "Horsens",
+      "branches": {
+        "3f": "3f-horsens",
+        "hk": "hk-sydjylland",
+        "foa": "foa-horsens",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 8722,
+      "to": 8739,
+      "region": "Hedensted",
+      "branches": {
+        "3f": "3f-hedensted",
+        "hk": "hk-sydjylland",
+        "foa": "foa-horsens",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 8740,
+      "to": 8799,
+      "region": "Horsens-egnen",
+      "branches": {
+        "3f": "3f-horsens",
+        "hk": "hk-sydjylland",
+        "foa": "foa-horsens",
+        "danskmetal": "metal-syd"
+      }
+    },
+    {
+      "from": 8800,
+      "to": 8899,
+      "region": "Viborg",
+      "branches": {
+        "3f": "3f-viborg",
+        "hk": "hk-midtvest",
+        "foa": "foa-midtjylland",
+        "danskmetal": "metal-vest"
+      }
+    },
+    {
+      "from": 8900,
+      "to": 8999,
+      "region": "Randers",
+      "branches": {
+        "3f": "3f-randers",
+        "hk": "hk-ostjylland",
+        "foa": "foa-randers",
+        "danskmetal": "metal-aarhus"
+      }
+    },
+    {
+      "from": 9000,
+      "to": 9299,
+      "region": "Aalborg",
+      "branches": {
+        "3f": "3f-aalborg",
+        "hk": "hk-nordjylland",
+        "foa": "foa-nordjylland",
+        "danskmetal": "metal-nord"
+      }
+    },
+    {
+      "from": 9300,
+      "to": 9499,
+      "region": "Nordjylland syd",
+      "branches": {
+        "3f": "3f-nordjylland",
+        "hk": "hk-nordjylland",
+        "foa": "foa-nordjylland",
+        "danskmetal": "metal-nord"
+      }
+    },
+    {
+      "from": 9500,
+      "to": 9599,
+      "region": "Hobro",
+      "branches": {
+        "3f": "3f-hjobro",
+        "hk": "hk-nordjylland",
+        "foa": "foa-nordjylland",
+        "danskmetal": "metal-nord"
+      }
+    },
+    {
+      "from": 9600,
+      "to": 9699,
+      "region": "Løgstør/Midtfjord",
+      "branches": {
+        "3f": "3f-midtfjord",
+        "hk": "hk-nordjylland",
+        "foa": "foa-nordjylland",
+        "danskmetal": "metal-nord"
+      }
+    },
+    {
+      "from": 9700,
+      "to": 9799,
+      "region": "Brønderslev",
+      "branches": {
+        "3f": "3f-midtvendsyssel",
+        "hk": "hk-nordjylland",
+        "foa": "foa-vendsyssel",
+        "danskmetal": "metal-nord"
+      }
+    },
+    {
+      "from": 9800,
+      "to": 9899,
+      "region": "Hjørring",
+      "branches": {
+        "3f": "3f-skagerak",
+        "hk": "hk-nordjylland",
+        "foa": "foa-vendsyssel",
+        "danskmetal": "metal-nord"
+      }
+    },
+    {
+      "from": 9900,
+      "to": 9999,
+      "region": "Frederikshavn",
+      "branches": {
+        "3f": "3f-frederikshavn",
+        "hk": "hk-nordjylland",
+        "foa": "foa-frederikshavn",
+        "danskmetal": "metal-nord"
+      }
+    }
+  ]
+}
