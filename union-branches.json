@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-25",
-  "disclaimer": "Public local-branch contacts for vejledende guidance. Mapping from postnummer to branch is approximate and should be confirmed on the union website. NemLøn lists role, sector group and branch only — never staff names.",
+  "disclaimer": "Public local-branch contacts for vejledende guidance. Mapping from postnummer to branch is approximate and should be confirmed on the union website. Løntolk lists role, sector group and branch only — never staff names.",
   "sources": [
     "https://www.3f.dk/kontakt/find-afdeling",
     "https://www.hk.dk/omhk/kontakt",
